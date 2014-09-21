@@ -9,4 +9,5 @@ http://mathtran.org/formulas/
 5. D=3 controls the size, can change this to D=2
 
 Example:
+
 ![](http://www.mathtran.org/cgi-bin/mathtran?D=2;tex=%20Ax%20%3D%20%5Cfrac%7B1%7D%7B2%7D%0D%0A)
