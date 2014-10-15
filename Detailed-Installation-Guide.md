@@ -1,9 +1,9 @@
 1. Search if python 2.7 exists
-  1. If not, install python and necessary packages from Anaconda repository
-  2. If packages are missing, try looking for them on Christoph Gohlke’s website (http://www.lfd.uci.edu/~gohlke/pythonlibs/)
+  1. If not, install a python distribution, for example Anaconda or Enthought
+  2. If packages are missing, try looking for them on Christoph Gohlke’s website (http://www.lfd.uci.edu/~gohlke/pythonlibs/), or the python package index PyPi (https://pypi.python.org/pypi)
 2. Setup Git hub repository from github.com. May have to register and sign-in
   1. Activate “Watch,” “Star” and “Fork” on the SUave git hub webpage
-    1. Look at “git branching model” on Google to learn about the “Fork” and other functions/features of Git (http://nvie.com/posts/a-successful-git-branching-model/)
+  2. Look at “git branching model” on Google to learn about the “Fork” and other functions/features of Git (http://nvie.com/posts/a-successful-git-branching-model/)
 2. Also install Git client on Windows machine (http://git-scm.com/download/win)
   1. Uncheck “Windows Explorer Integration” during the software install process
   2. Select “Checkout as-is, Unix-style…”
