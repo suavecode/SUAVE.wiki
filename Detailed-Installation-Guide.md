@@ -11,7 +11,7 @@
   1. $ git clone <git URL>
 4. Install the SUAVE code from the “trunk” folder of the cloned SUAVE git repository using the following command:
   1. $ python setup.py develop
-5. Next, go to any directory other than the trunk and open python from command window and type “import SUAVE” and then “SUAVE.__file__” to look at the folder where SUAVE is installed. If there is no problem importing SUAVE, then that means SUAVE has been installed properly
+5. Next, go to any directory other than the trunk and open python from command window and type ```import SUAVE``` and then```SUAVE.__file__``` to look at the folder where SUAVE is installed. If there is no problem importing SUAVE, then that means SUAVE has been installed properly
 6. Search for “github update fork” in Google (https://help.github.com/articles/syncing-a-fork/)
   1. Click on the link in the “Tip” dialog box for necessary “upstream” commands for push and pull requests. Here are some basic commands:
     1. In the SUAVE directory which has been cloned, type “git remote –v” and it should show the “origin” directory for “fetch” and “push”. This would be your own “cloned” git repository
