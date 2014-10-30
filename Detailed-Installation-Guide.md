@@ -1,6 +1,11 @@
+_Refer to the notes at the end of this document for a glimpse into what Git is all about._
+
+### Prerequisites:
 1. Search if python 2.7 exists
-  1. If not, install a python distribution, for example Anaconda or Enthought
-  2. If packages are missing, try looking for them on Christoph Gohlke’s website (http://www.lfd.uci.edu/~gohlke/pythonlibs/), or the python package index PyPi (https://pypi.python.org/pypi)
+ 1. a. If not, install python and necessary packages from Anaconda repository
+ 1. b. SUAVE also requires _numpy_, _scipy_ and _matplot_ libraries/packages
+ 1. c. If the above and other relevant packages are missing, error message will be displayed later on when you are building the SUAVE code. So, install the packages in 1.b. now, and any others that are indicated to you later on.
+ 1. d. Most packages are available on the internet. A good source is Christoph Gohlke’s website (_http://www.lfd.uci.edu/~gohlke/pythonlibs/_)
 2. Setup Git hub repository from github.com. May have to register and sign-in
   1. Activate “Watch,” “Star” and “Fork” on the SUave git hub webpage
   2. Look at “git branching model” on Google to learn about the “Fork” and other functions/features of Git (http://nvie.com/posts/a-successful-git-branching-model/)
