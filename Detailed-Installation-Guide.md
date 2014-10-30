@@ -31,7 +31,7 @@
 
 #### Managing your Git repository, “pushing” to Github and other things
 1. Search for “Github update fork” in Google (https://help.github.com/articles/syncing-a-fork/)
-2. Click on the link in the “Tip” dialog box for necessary “upstream” commands for push and pull requests. Here are some basic commands...
+2. Click on the link in the “Tip” dialog box for necessary “upstream” commands for push and pull requests. Here are some basic commands:
 3. Adding the upstream "remote"
   1. In the SUAVE directory which has been cloned, type `git remote –v` and it should show the “origin” directory for “fetch” and “push”. This would be your own “cloned” Git repository
   2. Then add an upstream repository (the main suavecode/SUAVE repository in this case) using `git remote add upstream <address of main repository>`
