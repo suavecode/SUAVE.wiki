@@ -1,5 +1,6 @@
 #####_Refer to the notes at the end of this document for a glimpse into what Git is all about._
 
+
 #### Prerequisites
 1. Search if python 2.7 exists
   1. If not, install python and necessary packages from Anaconda repository
@@ -16,6 +17,7 @@
     * If not, ask the person in charge of the repository or “fork” for permission, and get its Git link (“Git URL”)
   2. Activate “Watch,” “Star” and “Fork” on the SUave Git hub webpage at “Git URL”
     * Look at “Git branching model” on Google to learn about the “Fork” and other functions/features of Git (http://nvie.com/posts/a-successful-git-branching-model/)
+
 
 #### SUAVE installation
 1. Obtain the URL (“Git URL”) of the clone Github repository you want to install on your machine. This is either given to you by someone who is the owner of that repository or you can obtain it from a small link shown at the bottom right of the repositories webpage on github.com
@@ -35,6 +37,7 @@
   3. Then fetch updates from upstream repository `git fetch upstream`
   4. To merge the changes, use `git merge upstream/master`
   5. To push change, use `git push origin master`
+
 
 #### What is Git?
 Git is an open source program for tracking changes in text files. It was written by the author of the Linux operating system, and is the core technology that GitHub, the social and user interface, is built on top of (https://help.github.com/articles/github-glossary/#git).
