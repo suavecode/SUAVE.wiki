@@ -6,7 +6,7 @@
   1. If not, install python and necessary packages from Anaconda repository
   2. SUAVE also requires _numpy_, _scipy_ and _matplot_ libraries/packages
   3. If the above and other relevant packages are missing, error message will be displayed later on when you are building the SUAVE code. So, install the packages in 1.b. now, and any others that are indicated to you later on.
-  4. Most packages are available on the internet. A good source is Christoph Gohlke’s website (_http://www.lfd.uci.edu/~gohlke/pythonlibs/_)
+  4. Most packages are available on the internet. A good source is Christoph Gohlke’s website (http://www.lfd.uci.edu/~gohlke/pythonlibs/)
 2. Install _pip_ for python. There are good instructions available to do this on the internet. An example is http://www.saltycrane.com/blog/2010/02/how-install-pip-ubuntu/
 3. Make sure “Git client” is installed. Git is default with most Linux-based computers, but double check.
   1. Install Git client on Windows machine (http://git-scm.com/download/win; https://help.github.com/articles/set-up-git/)
