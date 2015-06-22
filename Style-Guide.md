@@ -1,19 +1,28 @@
 
-### Style Guide
+SUAVE is built on a slightly modified PEP8 style guide, with changes made to implement a data-oriented view of the code.  To help support discovering code, the SUAVE folder structure explicitly mirrors the package structure.  Flexibility of the package structure is important, so in general all objects live in their own file, with the same file name as the object name.  In order to maintain a separation between Analysis and Data structures, there are often parallel package trees inside the main branches of the package, like SUAVE.Methods.Aerodynamics and SUAVE.Analysis.Aerodynamics.  Where possible the names of fields that live in the SUAVE package are written out verbosely, avoiding jargon built on mathematical variable names or acronyms. 
 
-
-
+Templates for new methods and objects can be found in the SUAVE repo's [templates](https://github.com/suavecode/SUAVE/tree/develop/templates) folder.
 
 ### Naming Convention
 
-* Class_Type_Or_Package - upper case with underscore <br>
-   basically if you access the object via SUAVE.*, it should have this naming style.  The underscores are chosen here to permit the inclusion of acronyms if needed.
-* any_variable_name - lower case with underscore <br>
-   this includes working variables and instantiated objects.
-* field_name - lower case with underscore
-* chunk similar field types under a containing field
-* bias names towards being specific
-* write out field name verbosely, but try to keep short
+In terms of typography -- 
+
+* ```any_variable_name``` - lower case with underscore <br>
+   This includes working variables and instantiated objects.
+* ```field_name``` - lower case with underscore
+   Any field of an object should be lower case.
+* ```function_name``` - lower case with underscore
+* ```Class_Type``` - upper case with underscore <br>
+   The underscores are chosen here to permit the inclusion of acronyms if needed and to maintain symmetry with field name styling.
+* ```Package_Name``` - upper case with underscore <br>
+   For example folders within the SUAVE package.
+
+
+In terms of naming --
+
+* Chunk similar field types under a containing field
+* Bias names towards being specific
+* Write out field name verbosely, but try to keep short
 
 
 ### Development Life Cycle
@@ -34,6 +43,5 @@ As you develop new features for SUAVE, this is generally how you can expect your
   
 3. Full-Blown Subpackage <br>
    As you write more code, and follow the SUAVE style of keeping one file per object, you will need to create a folder to contain a subpackage.  This step may come later in the life of your code, so don't rush to it if you don't need the extra overhead.
-
 
 
