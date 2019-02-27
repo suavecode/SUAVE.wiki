@@ -1,1 +1,1 @@
-All of our information is available on our [main site](suave.stanford.edu). It also has a [forum](http://suave.stanford.edu/forum/) for any other questions.
+All of our information is available on our [main site](http://suave.stanford.edu). It also has a [forum](http://suave.stanford.edu/forum.html) for any other questions.
